@@ -1,0 +1,5 @@
+name: ilkatman
+main: com.filter.firstlayer.FirstLayerFilter
+version: 1.0
+api-version: 1.13
+description: buhariabibirincikatman.

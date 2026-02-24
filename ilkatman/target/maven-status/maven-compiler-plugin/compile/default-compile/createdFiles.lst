@@ -1,0 +1,6 @@
+com\filter\firstlayer\FirstLayerFilter.class
+com\filter\firstlayer\ChatListener.class
+com\filter\firstlayer\FilterManager.class
+com\filter\firstlayer\FilterMethod.class
+com\filter\firstlayer\FilterManager$1.class
+com\filter\firstlayer\FilterEntry.class

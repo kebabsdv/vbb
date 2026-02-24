@@ -1,0 +1,26 @@
+Messages:
+  filtrelendi: "&cMesajin engellendi! ({kategori})"
+FirstLayer:
+  kufur:
+    Equals:
+      KelimeDizisi: ["orospu", "sik"]
+    Contains:
+      KelimeDizisi: ["amk", "bok"]
+    Regex:
+      KelimeDizisi: ["orospu", "sik"]
+  ailevi_kufur:
+    Regex:
+      KelimeDizisi: ["anani", "baban", "oc"]
+  hakaret:
+    Equals:
+      KelimeDizisi: ["mal", "gerizekali"]
+    Contains:
+      kelimedizisi: ["aptal", "salak"]
+    Regex:
+      KelimeDizisi: ["mal", "salak", "gerizekali"]
+  argo:
+    Contains:
+      KelimeDizisi: ["aptal", "salak"]
+  asagilama:
+    Regex:
+      KelimeDizisi: ["rezil", "pislik"]
